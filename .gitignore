@@ -1,0 +1,37 @@
+# Python
+backend/.venv/
+backend/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Node
+frontend/node_modules/
+
+# Build
+frontend/dist/
+backend/build/
+
+# ML Models
+models/
+*.pt
+*.pth
+*.onnx
+
+# Dataset
+datasets/
+
+# Environment
+.env
+*.env
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
